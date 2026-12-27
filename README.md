@@ -14,3 +14,13 @@ Served with CORS through jsDelivr, pinned to tag `v1`:
 Backup: GitHub Pages, `https://reyespaintingbuiltins.github.io/reyes-site-assets/fly/<file>`
 
 Project & photo: REYES LLC
+
+`fly-m/` and `fly-d/` (tag `v5`): the same 120 fly-through frames as separate WebP images,
+for the smooth hero preview.
+
+- `fly-m/fly-m-f000..f119.webp`: 720x396 (phone tier)
+- `fly-d/fly-d-f000..f119.webp`: 1280x704 (desktop tier)
+
+`https://cdn.jsdelivr.net/gh/REYESPaintingBuiltins/reyes-site-assets@v5/fly-m/fly-m-f000.webp`
+
+Tag `v1` is unchanged and still serves the live homepage sprite sheets.
