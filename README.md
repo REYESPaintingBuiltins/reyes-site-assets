@@ -24,3 +24,16 @@ for the smooth hero preview.
 `https://cdn.jsdelivr.net/gh/REYESPaintingBuiltins/reyes-site-assets@v5/fly-m/fly-m-f000.webp`
 
 Tag `v1` is unchanged and still serves the live homepage sprite sheets.
+
+## Layout on main (since v11, Dec 28, 2026)
+
+Legacy preview folders fly/, cine/, builtin/, fly-m/, fly-d/ and scroll3d/ were removed from main
+to keep the repository under jsDelivr's 50 MB package limit. They remain available at their pinned tags
+(v1-v5), which are unchanged.
+
+Folders kept on main:
+- smooth/ (live homepage hero, served at @v6)
+- built-ins-3d/ (live /custom-built-ins, served at @v8)
+- kitchen-bath-3d/ (live /kitchen-bathroom-cabinets, served at @v8)
+- painting-before-after/ (live /residential-interior-exterior, served at @v9)
+- historic-restoration/ (/historical-renovation-restoration, served at @v11)
