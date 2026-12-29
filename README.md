@@ -37,3 +37,4 @@ Folders kept on main:
 - kitchen-bath-3d/ (live /kitchen-bathroom-cabinets, served at @v8)
 - painting-before-after/ (live /residential-interior-exterior, served at @v9)
 - historic-restoration/ (/historical-renovation-restoration, served at @v11)
+- remodeling/ (/remodeling-renovation, served at @v12)
