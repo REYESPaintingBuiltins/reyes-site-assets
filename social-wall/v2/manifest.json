@@ -1,0 +1,234 @@
+{
+  "version": "2.0",
+  "updated": "2026-12-30",
+  "profiles": {
+    "instagram": "https://www.instagram.com/reyes.painting.buildins/",
+    "facebook": "https://www.facebook.com/104259922528450",
+    "tiktok": "https://www.tiktok.com/@reyespaintingbuiltins",
+    "youtube": "https://www.youtube.com/@REYESPaintingBuilt-ins-m8u"
+  },
+  "tiles": [
+    {
+      "id": "01",
+      "img": "tiles/01.webp",
+      "platform": "instagram",
+      "title": "Finished Kitchen",
+      "location": "Georgia, VT",
+      "date": "2026-12-09",
+      "url": "https://www.instagram.com/p/Dgvt1VOFJX6/"
+    },
+    {
+      "id": "02",
+      "img": "tiles/02.webp",
+      "platform": "facebook",
+      "title": "Carriage-Style Garage",
+      "location": "South Burlington, VT",
+      "date": "2026-12-12",
+      "url": "https://facebook.com/1198402109787067/posts/1206133182347293"
+    },
+    {
+      "id": "03",
+      "img": "tiles/03.webp",
+      "platform": "tiktok",
+      "title": "Mahogany Entry & Cedar Porch",
+      "location": "Vermont",
+      "date": "2026-12-26",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7723803476022676749",
+      "video": "clips/03.mp4"
+    },
+    {
+      "id": "04",
+      "img": "tiles/04.webp",
+      "platform": "instagram",
+      "title": "Classic White & Red Door",
+      "location": "Fairfax, VT",
+      "date": "2026-12-13",
+      "url": "https://www.instagram.com/p/Dg6BBziFW7V/"
+    },
+    {
+      "id": "05",
+      "img": "tiles/05.webp",
+      "platform": "facebook",
+      "title": "Sprayed Cabinetry & Shelving",
+      "location": "Vermont",
+      "date": "2026-12-15",
+      "url": "https://facebook.com/reel/1493234059549311",
+      "video": "clips/05.mp4"
+    },
+    {
+      "id": "06",
+      "img": "tiles/06.webp",
+      "platform": "tiktok",
+      "title": "Fine Carpentry Staircase",
+      "location": "Vermont",
+      "date": "2026-12-22",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7722268543693131021"
+    },
+    {
+      "id": "07",
+      "img": "tiles/07.webp",
+      "platform": "instagram",
+      "title": "Historic Church Restoration",
+      "location": "Vermont",
+      "date": "2026-12-21",
+      "url": "https://www.instagram.com/reel/DhOnT94wX3L/",
+      "video": "clips/07.mp4"
+    },
+    {
+      "id": "08",
+      "img": "tiles/08.webp",
+      "platform": "facebook",
+      "title": "Exterior Trim & Paint",
+      "location": "Montpelier, VT",
+      "date": "2026-12-07",
+      "url": "https://facebook.com/1198402109787067/posts/1200934659533812"
+    },
+    {
+      "id": "09",
+      "img": "tiles/09.webp",
+      "platform": "tiktok",
+      "title": "Festool HEPA Shop Prep",
+      "location": "Milton, VT",
+      "date": "2026-12-17",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7720288969048526093",
+      "video": "clips/09.mp4"
+    },
+    {
+      "id": "10",
+      "img": "tiles/10.webp",
+      "platform": "instagram",
+      "title": "Exterior Transformation",
+      "location": "Warren, VT",
+      "date": "2026-12-10",
+      "url": "https://www.instagram.com/p/DgxcJNSlSg6/"
+    },
+    {
+      "id": "11",
+      "img": "tiles/11.webp",
+      "platform": "facebook",
+      "title": "Sunlit Living Room Finish",
+      "location": "Vermont",
+      "date": "2026-12-18",
+      "url": "https://facebook.com/reel/1904603470531331"
+    },
+    {
+      "id": "12",
+      "img": "tiles/12.webp",
+      "platform": "tiktok",
+      "title": "Staircase & Crisp Trim",
+      "location": "Burlington, VT",
+      "date": "2026-12-20",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7721433251394456846"
+    },
+    {
+      "id": "13",
+      "img": "tiles/13.webp",
+      "platform": "instagram",
+      "title": "Custom Built-In Bookcase",
+      "location": "Vermont",
+      "date": "2026-12-26",
+      "url": "https://www.instagram.com/reel/Dhb1--buhJh/"
+    },
+    {
+      "id": "14",
+      "img": "tiles/14.webp",
+      "platform": "facebook",
+      "title": "Covered Porch & Trim",
+      "location": "Warren, VT",
+      "date": "2026-12-19",
+      "url": "https://facebook.com/reel/1494959475915896"
+    },
+    {
+      "id": "15",
+      "img": "tiles/15.webp",
+      "platform": "tiktok",
+      "title": "Finished Exterior Lines",
+      "location": "South Burlington, VT",
+      "date": "2026-12-14",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7719299304770325774"
+    },
+    {
+      "id": "16",
+      "img": "tiles/16.webp",
+      "platform": "instagram",
+      "title": "Brick & Stair Walkthrough",
+      "location": "Burlington, VT",
+      "date": "2026-12-20",
+      "url": "https://www.instagram.com/reel/DhLZXcvBhqP/",
+      "video": "clips/16.mp4"
+    },
+    {
+      "id": "17",
+      "img": "tiles/17.webp",
+      "platform": "facebook",
+      "title": "Cedar Ceiling Porch",
+      "location": "Vermont",
+      "date": "2026-12-26",
+      "url": "https://facebook.com/reel/1487542396249219"
+    },
+    {
+      "id": "18",
+      "img": "tiles/18.webp",
+      "platform": "tiktok",
+      "title": "Custom Millwork Sanding",
+      "location": "Milton, VT",
+      "date": "2026-12-12",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7718605707083402509"
+    },
+    {
+      "id": "19",
+      "img": "tiles/19.webp",
+      "platform": "instagram",
+      "title": "Factory-Smooth Cabinets",
+      "location": "Burlington, VT",
+      "date": "2026-12-15",
+      "url": "https://www.instagram.com/reel/Dg_KubPgj0L/"
+    },
+    {
+      "id": "20",
+      "img": "tiles/20.webp",
+      "platform": "facebook",
+      "title": "Interior Hallway Refinish",
+      "location": "Burlington, VT",
+      "date": "2026-12-11",
+      "url": "https://facebook.com/1198402109787067/posts/1205379185756026"
+    },
+    {
+      "id": "21",
+      "img": "tiles/21.webp",
+      "platform": "tiktok",
+      "title": "Cedar Siding Restoration",
+      "location": "Warren, VT",
+      "date": "2026-12-19",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7721031367332613389"
+    },
+    {
+      "id": "22",
+      "img": "tiles/22.webp",
+      "platform": "instagram",
+      "title": "Charcoal & Crisp White",
+      "location": "Vermont",
+      "date": "2026-12-14",
+      "url": "https://www.instagram.com/reel/Dg8lvbWxhvE/"
+    },
+    {
+      "id": "23",
+      "img": "tiles/23.webp",
+      "platform": "facebook",
+      "title": "Inside the REYES Woodshop",
+      "location": "Milton, VT",
+      "date": "2026-12-17",
+      "url": "https://facebook.com/reel/1679478317003254",
+      "video": "clips/23.mp4"
+    },
+    {
+      "id": "24",
+      "img": "tiles/24.webp",
+      "platform": "tiktok",
+      "title": "Precision Interior Cut-In",
+      "location": "Vermont",
+      "date": "2026-12-18",
+      "url": "https://www.tiktok.com/@reyespaintingbuiltins/video/7720783678275620110"
+    }
+  ]
+}
