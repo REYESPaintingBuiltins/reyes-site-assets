@@ -1,0 +1,3 @@
+REYES Painting & Built-ins — 3D Service-Area Map Assets (contact-map/v2)
+Elevation DEM source: Mapzen / AWS Open Data Terrain Tiles (Terrarium format), derived from USGS NED / 3DEP & NASA SRTM (public domain / CC0).
+Baked custom textures and static 3D terrain render generated for www.reyespb-ins.com.
